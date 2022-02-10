@@ -30,7 +30,7 @@ You will need 2 partitions (3 if you wish to use a swap partition):
 
 - [optional] swap partition (swap - ...)
 
-##### EFI partition
+### EFI partition
 
 You can create your EFI-partition using the following command:
 
@@ -38,13 +38,13 @@ You can create your EFI-partition using the following command:
 mksf.fat -F32 /dev/<your partition>
 ```
 
-##### root partition
+### root partition
 
 ```bash
 mkfs.ext4 /dev/<your partition>
 ```
 
-swap partition (optional)
+### swap partition (optional)
 
 ```bash
 mkswap /dev/<your partition>
