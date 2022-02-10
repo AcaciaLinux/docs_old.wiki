@@ -30,9 +30,9 @@ You will need 2 partitions (3 if you wish to use a swap partition):
 
 - [optional] swap partition (swap - ...)
 
-### EFI partition
+You may now run the following commands as <u>root</u>:
 
-You can create your EFI-partition using the following command:
+### EFI partition
 
 ```bash
 mksf.fat -F32 /dev/<your partition>
@@ -48,4 +48,32 @@ mkfs.ext4 /dev/<your partition>
 
 ```bash
 mkswap /dev/<your partition>
+```
+
+## Mounting
+
+Once you have created your partitions, you will have to mount them as **<u>root</u>**. We recommend creating a mount-point as follows, the directory name can vary:
+
+```bash
+mkdir -p /mnt/acacialinux
+```
+
+Now you can mount your root partition, still as **<u>root</u>**:
+
+```bash
+mount /dev/<root partition> /mnt/acacialinux
+```
+
+## Deploying the root file system
+
+Once you mounted your partitions, you may change your current working directory:
+
+```bash
+cd /mnt/acacialinux
+```
+
+And then download the root file system tarball (currently not available). Using the command ```ls``` you can determine the name of the tarball, say it is named ```acacialinux.tar.xz``` you can extract it using the following command (as **<u>root</u>**):
+
+```bash
+tar xpfv acacialinux.tar.xz
 ```
