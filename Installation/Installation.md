@@ -77,3 +77,7 @@ And then download the root file system tarball (currently not available). Using 
 ```bash
 tar xpfv acacialinux.tar.xz
 ```
+
+## Booting
+
+You may now refer to [GRUB installation](https://github.com/AcaciaLinux/docs/wiki/GRUB) to make your AcaciaLinux bootable.
