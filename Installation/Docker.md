@@ -47,6 +47,14 @@ docker create --name myAcaciaLinux -t -i acacialinux/acacialinux:latest bash
 
 This will create a container named `myAcaciaLinux` using our generated image and on startup, it will execute the command `bash`.
 
+## Starting the container
+
+Before using the container, you will have to start it using the following command:
+
+```bash
+docker start myAcaciaLinux
+```
+
 ## Using the container
 
 If you want to receive a shell from the container just use the following command on your host:
