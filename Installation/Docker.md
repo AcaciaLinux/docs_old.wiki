@@ -42,7 +42,7 @@ docker build -t acacialinux/acacialinux acaciaImage
 Once we created the image, we can instantiate containers from it using the following command:
 
 ```bash
-docker create -t -i acacialinux/acacialinux:latest bash --name myAcaciaLinux
+docker create --name myAcaciaLinux -t -i acacialinux/acacialinux:latest bash
 ```
 
 This will create a container named `myAcaciaLinux` using our generated image and on startup, it will execute the command `bash`.
