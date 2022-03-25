@@ -1,4 +1,13 @@
-# Creating a Docker container
+# Getting the container image
+## Pulling the container
+ We do provide a image on the docker hub. You can download it using the following command. You can skip the step of creating your container.
+ ```bash
+ docker pull maxkofler/acacialinux
+ ```
+
+ If you want to create the image yourself, follow the steps of "Creating a Docker container image"
+
+# Creating a Docker container image
 
 This guide helps you to create a docker image of your AcaciaLinux, this is mainly for development reasons.
 
@@ -37,17 +46,19 @@ Once the upper steps are done, you can build the docker image using the followin
 docker build -t acacialinux/acacialinux acaciaImage
 ```
 
-## Creating a container
+# Creating a container
 
 Once we created the image, we can instantiate containers from it using the following command:
 
 ```bash
-docker create --name myAcaciaLinux -t -i acacialinux/acacialinux:latest bash
+docker create --name myAcaciaLinux -t -i maxkofler/acacialinux:latest bash
 ```
 
 This will create a container named `myAcaciaLinux` using our generated image and on startup, it will execute the command `bash`.
 
-## Starting the container
+If you created the container yourself, use `acacialinux/acacialinux` instead of `maxkofler/acacialinux`.
+
+# Starting the container
 
 Before using the container, you will have to start it using the following command:
 
@@ -55,7 +66,7 @@ Before using the container, you will have to start it using the following comman
 docker start myAcaciaLinux
 ```
 
-## Using the container
+# Using the container
 
 If you want to receive a shell from the container just use the following command on your host:
 
@@ -69,6 +80,13 @@ And to apply your bash config once in the container:
 source /etc/profile
 ```
 
-## That's it!
+# Passing through a directory
+
+If you want to pass the container a local directory you can skip the steps of pulling, creating and starting the container and use this step immediately:
+```bash
+docker run --name=<myName> -it -d -v /absolute/path/to/source/:/path/in/container maxkofler/acacialinux bash
+```
+
+# That's it!
 
 You now have a AcaciaLinux container at your disposal, and you can create many more from your image!
