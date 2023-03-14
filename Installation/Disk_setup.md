@@ -1,6 +1,8 @@
 # Disk setup
 
-All linux distributions need at least a `root` partition. It is recommended to have a `swap` partition and if you want to boot your system, you will need a `EFI` partition. If you desire, you can have a separate home partition
+All linux distributions need at least a `root` partition. It is recommended to have a `swap` partition and if you want to boot your system, you will need a `EFI` partition. If you desire, you can have a separate home partition.
+
+To configure the partition layout, you may use a program such as `parted` or `cfdisk`. There is an ample amount of guides in the internet on how to use them.
 
 ## `root` [`*`]
 ```yml
