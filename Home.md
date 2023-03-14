@@ -14,3 +14,6 @@ To install an AcaciaLinux system, you can reference the [guide](./Installation.m
 - [branch](https://github.com/AcaciaLinux/branch) - the packager
 
 - [seed](https://github.com/AcaciaLinux/seed) - the installer
+
+
+There is a guide to [writing docs](/Writing_docs.md)
