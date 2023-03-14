@@ -4,8 +4,6 @@ AcaciaLinux is a custom linux distribution for education purposes. It is a passi
 
 The AcaciaLinux project currently contains the following projects:
 
-# Installation
-To install an AcaciaLinux system, you can reference the [guide](/Installation.md).
 
 - The core distribution
 
@@ -17,3 +15,6 @@ To install an AcaciaLinux system, you can reference the [guide](/Installation.md
 
 
 There is a guide to [writing docs](/Writing_docs.md)
+
+# Installation
+To install an AcaciaLinux system, you can reference the [guide](/installation.md).
