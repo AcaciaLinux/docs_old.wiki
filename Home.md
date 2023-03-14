@@ -14,7 +14,7 @@ The AcaciaLinux project currently contains the following projects:
 - [seed](https://github.com/AcaciaLinux/seed) - the installer
 
 
-There is a guide to [writing docs](/Writing_docs.md)
+There is a guide to [writing docs](/writing_docs.md)
 
 # Installation
 To install an AcaciaLinux system, you can reference the [guide](/installation.md).
